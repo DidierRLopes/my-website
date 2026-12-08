@@ -188,3 +188,4 @@
 - [2026-10-04-the-future-of-personal-gaming-and-software-really](https://didierlopes.com/blog/2026-10-04-the-future-of-personal-gaming-and-software-really)
 - [2026-10-13-your-investment-idea-is-an-8-10-so-what](https://didierlopes.com/blog/2026-10-13-your-investment-idea-is-an-8-10-so-what)
 - [2026-11-11-you-should-buy-an-esp32](https://didierlopes.com/blog/2026-11-11-you-should-buy-an-esp32)
+- [2026-12-06-one-last-chapter-building-brightquery-workspace-and-its-ai-agent](https://didierlopes.com/blog/2026-12-06-one-last-chapter-building-brightquery-workspace-and-its-ai-agent)

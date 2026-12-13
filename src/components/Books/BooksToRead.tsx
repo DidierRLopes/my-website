@@ -201,12 +201,6 @@ const data: Book[] = [
 		category: "investing",
 	},
 	{
-		title: "Market Wizards: Interviews with Top Traders",
-		author: "Jack D. Schwager",
-		image: "/books/market-wizards-interviews-with-top-traders.jpeg",
-		category: "wall-street",
-	},
-	{
 		title: "The Alchemy of Finance",
 		author: "George Soros",
 		image: "/books/the-alchemy-of-finance.jpeg",

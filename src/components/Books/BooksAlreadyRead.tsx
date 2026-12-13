@@ -704,6 +704,12 @@ const data: Book[] = [
 		image:
 			"/books/more-money-than-god-hedge-funds-and-the-making-of-a-new-elite.jpeg",
 		category: "wall-street",
+	},
+	{
+		title: "Market Wizards: Interviews with Top Traders",
+		author: "Jack D. Schwager",
+		image: "/books/market-wizards-interviews-with-top-traders.jpeg",
+		category: "wall-street",
 	}
 ];
 

@@ -710,6 +710,14 @@ const data: Book[] = [
 		author: "Jack D. Schwager",
 		image: "/books/market-wizards-interviews-with-top-traders.jpeg",
 		category: "wall-street",
+	},
+	{
+		title:
+			"Freakonomics, Revised and Expanded Edition: A Rogue Economist Explores the Hidden Side of Everything",
+		author: "Steven D. Levitt, Stephen J. Dubner",
+		image:
+			"/books/freakonomics-a-rogue-economist-explores-the-hidden-side-of-everything.jpg",
+		category: "decisions",
 	}
 ];
 

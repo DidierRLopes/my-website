@@ -817,14 +817,6 @@ const data: Book[] = [
 		category: "decisions",
 	},
 	{
-		title:
-			"Freakonomics, Revised and Expanded Edition: A Rogue Economist Explores the Hidden Side of Everything",
-		author: "Steven D. Levitt, Stephen J. Dubner",
-		image:
-			"/books/freakonomics-a-rogue-economist-explores-the-hidden-side-of-everything.jpg",
-		category: "decisions",
-	},
-	{
 		title: "Iconoclast: A Neuroscientist Reveals How to Think Differently",
 		author: "Gregory Berns",
 		image:

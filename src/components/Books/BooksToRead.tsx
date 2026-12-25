@@ -913,6 +913,13 @@ const data: Book[] = [
 		image: "/books/option-volatility-and-pricing.jpg",
 		category: "quant",
 	},
+	{
+		title: "The Model Thinker: What You Need to Know to Make Data Work for You",
+		author: "Scott E. Page",
+		image:
+			"/books/the-model-thinker-what-you-need-to-know-to-make-data-work-for-you.jpg",
+		category: "decisions",
+	},
 ];
 
 export const booksToReadCount = data.length;

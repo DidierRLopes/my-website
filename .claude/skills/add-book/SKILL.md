@@ -65,7 +65,7 @@ Append a new object to the **end** of the `data` array (so it shows first on the
 
 ### 4. Verify
 
-- If a Docusaurus dev server is running, it hot-reloads. A newly added static image may require a dev server restart to be served.
+- If a Docusaurus dev server is running, it hot-reloads the list, but the pages render covers from `/thumbs/books/<slug>.webp`, which `scripts/generate-thumbnails.mjs` only creates on `start`/`build`. Run `node scripts/generate-thumbnails.mjs` (output is gitignored) or the new cover shows as a broken image locally. Production builds generate it automatically.
 - Books-to-read page: `/books/to-read`. Books-already-read page: `/books/already-read`.
 
 ## Notes

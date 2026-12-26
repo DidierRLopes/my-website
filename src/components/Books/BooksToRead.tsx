@@ -920,6 +920,20 @@ const data: Book[] = [
 			"/books/the-model-thinker-what-you-need-to-know-to-make-data-work-for-you.jpg",
 		category: "decisions",
 	},
+	{
+		title:
+			"Active Portfolio Management: A Quantitative Approach for Producing Superior Returns and Controlling Risk",
+		author: "Richard C. Grinold, Ronald N. Kahn",
+		image: "/books/active-portfolio-management.jpg",
+		category: "quant",
+	},
+	{
+		title:
+			"Black Edge: Inside Information, Dirty Money, and the Quest to Bring Down the Most Wanted Man on Wall Street",
+		author: "Sheelah Kolhatkar",
+		image: "/books/black-edge.jpg",
+		category: "wall-street",
+	},
 ];
 
 export const booksToReadCount = data.length;

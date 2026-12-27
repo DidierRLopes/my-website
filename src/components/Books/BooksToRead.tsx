@@ -934,6 +934,273 @@ const data: Book[] = [
 		image: "/books/black-edge.jpg",
 		category: "wall-street",
 	},
+	{
+		title: "How to Read a Book: The Classic Guide to Intelligent Reading",
+		author: "Mortimer J. Adler, Charles Van Doren",
+		image: "/books/how-to-read-a-book.jpg",
+		category: "personal-growth",
+	},
+	{
+		title: "Trading Systems and Methods",
+		author: "Perry J. Kaufman",
+		image: "/books/trading-systems-and-methods.jpg",
+		category: "quant",
+	},
+	{
+		title: "Physics",
+		author: "Aristotle",
+		image: "/books/physics-aristotle.jpg",
+		category: "ideas",
+	},
+	{
+		title: "De Anima (On the Soul)",
+		author: "Aristotle",
+		image: "/books/de-anima.jpg",
+		category: "ideas",
+	},
+	{
+		title: "The Nature of the Chemical Bond",
+		author: "Linus Pauling",
+		image: "/books/the-nature-of-the-chemical-bond.jpg",
+		category: "ideas",
+	},
+	{
+		title: "Suicidal Empathy: Dying to Be Kind",
+		author: "Gad Saad",
+		image: "/books/suicidal-empathy.jpg",
+		category: "ideas",
+	},
+	{
+		title:
+			"Principles for Dealing with the Changing World Order: Why Nations Succeed and Fail",
+		author: "Ray Dalio",
+		image: "/books/principles-for-dealing-with-the-changing-world-order.jpg",
+		category: "ideas",
+	},
+	{
+		title:
+			"The Copernican Revolution: Planetary Astronomy in the Development of Western Thought",
+		author: "Thomas S. Kuhn",
+		image: "/books/the-copernican-revolution.jpg",
+		category: "ideas",
+	},
+	{
+		title: "Skunk Works: A Personal Memoir of My Years at Lockheed",
+		author: "Ben R. Rich, Leo Janos",
+		image: "/books/skunk-works.jpg",
+		category: "stories",
+	},
+	{
+		title: "A Mathematician's Apology",
+		author: "G. H. Hardy",
+		image: "/books/a-mathematicians-apology.jpg",
+		category: "ideas",
+	},
+	{
+		title: "Wisdom Takes Work: Learn. Apply. Repeat.",
+		author: "Ryan Holiday",
+		image: "/books/wisdom-takes-work.jpg",
+		category: "personal-growth",
+	},
+	{
+		title:
+			"The Power of Full Engagement: Managing Energy, Not Time, Is the Key to High Performance and Personal Renewal",
+		author: "Jim Loehr, Tony Schwartz",
+		image: "/books/the-power-of-full-engagement.jpg",
+		category: "personal-growth",
+	},
+	{
+		title:
+			"Do Hard Things: Why We Get Resilience Wrong and the Surprising Science of Real Toughness",
+		author: "Steve Magness",
+		image: "/books/do-hard-things.jpg",
+		category: "personal-growth",
+	},
+	{
+		title: "The Metamorphosis of Prime Intellect",
+		author: "Roger Williams",
+		image: "/books/the-metamorphosis-of-prime-intellect.jpg",
+		category: "fiction",
+	},
+	{
+		title:
+			"The Maxwell Daily Reader: 365 Days of Insight to Develop the Leader Within You and Influence Those Around You",
+		author: "John C. Maxwell",
+		image: "/books/the-maxwell-daily-reader.jpg",
+		category: "leadership",
+	},
+	{
+		title:
+			"Quantitative Trading: How to Build Your Own Algorithmic Trading Business",
+		author: "Ernest P. Chan",
+		image: "/books/quantitative-trading.jpg",
+		category: "quant",
+	},
+	{
+		title: "Algorithmic Trading: Winning Strategies and Their Rationale",
+		author: "Ernest P. Chan",
+		image: "/books/algorithmic-trading.jpg",
+		category: "quant",
+	},
+	{
+		title: "Time Series Analysis",
+		author: "James D. Hamilton",
+		image: "/books/time-series-analysis.jpg",
+		category: "quant",
+	},
+	{
+		title: "Analysis of Financial Time Series",
+		author: "Ruey S. Tsay",
+		image: "/books/analysis-of-financial-time-series.jpg",
+		category: "quant",
+	},
+	{
+		title:
+			"The Mathematics of Money Management: Risk Analysis Techniques for Traders",
+		author: "Ralph Vince",
+		image: "/books/the-mathematics-of-money-management.jpg",
+		category: "quant",
+	},
+	{
+		title: "Testing and Tuning Market Trading Systems: Algorithms in C++",
+		author: "Timothy Masters",
+		image: "/books/testing-and-tuning-market-trading-systems.jpg",
+		category: "quant",
+	},
+	{
+		title: "Theory of Games and Economic Behavior",
+		author: "John von Neumann, Oskar Morgenstern",
+		image: "/books/theory-of-games-and-economic-behavior.jpg",
+		category: "decisions",
+	},
+	{
+		title: "The Strategy of Conflict",
+		author: "Thomas C. Schelling",
+		image: "/books/the-strategy-of-conflict.jpg",
+		category: "strategy",
+	},
+	{
+		title: "Decision Making Using Game Theory: An Introduction for Managers",
+		author: "Anthony Kelly",
+		image: "/books/decision-making-using-game-theory.jpg",
+		category: "decisions",
+	},
+	{
+		title:
+			"Mastering Game Theory: A Comprehensive Introduction to Strategic Decision Making",
+		author: "Ismail Saglam",
+		image: "/books/mastering-game-theory.jpg",
+		category: "decisions",
+	},
+	{
+		title:
+			"Game Theory in Action: An Introduction to Classical and Evolutionary Models",
+		author: "Stephen Schecter, Herbert Gintis",
+		image: "/books/game-theory-in-action.jpg",
+		category: "decisions",
+	},
+	{
+		title:
+			"Essentials of Game Theory: A Concise, Multidisciplinary Introduction",
+		author: "Kevin Leyton-Brown, Yoav Shoham",
+		image: "/books/essentials-of-game-theory.jpg",
+		category: "decisions",
+	},
+	{
+		title: "Applications of Game Theory in Deep Learning",
+		author: "Tanmoy Hazra, Kushal Anjaria, Aditi Bajpai, Akshara Kumari",
+		image: "/books/applications-of-game-theory-in-deep-learning.jpg",
+		category: "ai-data",
+	},
+	{
+		title:
+			"The Technological Republic: Hard Power, Soft Belief, and the Future of the West",
+		author: "Alexander C. Karp, Nicholas W. Zamiska",
+		image: "/books/the-technological-republic.jpg",
+		category: "ideas",
+	},
+	{
+		title: "Hedge Fund Market Wizards: How Winning Traders Win",
+		author: "Jack D. Schwager",
+		image: "/books/hedge-fund-market-wizards.jpg",
+		category: "wall-street",
+	},
+	{
+		title: "Capital in the Twenty-First Century",
+		author: "Thomas Piketty",
+		image: "/books/capital-in-the-twenty-first-century.jpg",
+		category: "ideas",
+	},
+	{
+		title: "The Pyramid Principle: Logic in Writing and Thinking",
+		author: "Barbara Minto",
+		image: "/books/the-pyramid-principle.jpg",
+		category: "writing",
+	},
+	{
+		title:
+			"That Will Never Work: The Birth of Netflix and the Amazing Life of an Idea",
+		author: "Marc Randolph",
+		image: "/books/that-will-never-work.jpg",
+		category: "stories",
+	},
+	{
+		title:
+			"The Coal Question: An Inquiry Concerning the Progress of the Nation, and the Probable Exhaustion of Our Coal-Mines",
+		author: "William Stanley Jevons",
+		image: "/books/the-coal-question.jpg",
+		category: "ideas",
+	},
+	{
+		title: "The Harada Method: The Spirit of Self-Reliance",
+		author: "Takashi Harada, Norman Bodek",
+		image: "/books/the-harada-method.jpg",
+		category: "personal-growth",
+	},
+	{
+		title:
+			"The Bitcoin Standard: The Decentralized Alternative to Central Banking",
+		author: "Saifedean Ammous",
+		image: "/books/the-bitcoin-standard.jpg",
+		category: "investing",
+	},
+	{
+		title: "Hackers & Painters: Big Ideas from the Computer Age",
+		author: "Paul Graham",
+		image: "/books/hackers-and-painters.jpg",
+		category: "startups",
+	},
+	{
+		title: "Purpose & Profit: A Guide To Discovering Your Life's Work",
+		author: "Dan Koe",
+		image: "/books/purpose-and-profit.jpg",
+		category: "personal-growth",
+	},
+	{
+		title: "Foundations of Machine Learning",
+		author: "Mehryar Mohri, Afshin Rostamizadeh, Ameet Talwalkar",
+		image: "/books/foundations-of-machine-learning.jpg",
+		category: "ai-data",
+	},
+	{
+		title: "Meditations",
+		author: "Marcus Aurelius",
+		image: "/books/meditations.jpg",
+		category: "personal-growth",
+	},
+	{
+		title:
+			"Steal Like an Artist: 10 Things Nobody Told You About Being Creative",
+		author: "Austin Kleon",
+		image: "/books/steal-like-an-artist.jpg",
+		category: "personal-growth",
+	},
+	{
+		title: "Game Theory and Behavior",
+		author: "Jeffrey Carpenter, Andrea Robbett",
+		image: "/books/game-theory-and-behavior.jpg",
+		category: "decisions",
+	},
 ];
 
 export const booksToReadCount = data.length;
